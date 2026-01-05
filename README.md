@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Nimbus Cloud Bot Status Monitor
 
 A comprehensive Python application that continuously monitors bot status in Nimbus Cloud, stores historical data in SQLite database, and sends automated email reports with detailed statistics.
@@ -308,3 +309,7 @@ This project is proprietary software.
 ## Support
 
 For issues or questions, check the logs in `nimbus_monitor.log` or contact the development team.
+=======
+# Nimbus_Bor_Monitor
+Nimbus Cloud Bot Monitor  Automated monitoring system that tracks Nimbus Cloud bot statuses 24/7, stores historical data, and sends automated daily/weekly email reports with performance analytics.
+>>>>>>> ad80259e0e935a4f60c071b39aa61670376755e0
