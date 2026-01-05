@@ -1,0 +1,26 @@
+[Unit]
+Description=Nimbus Cloud Bot Monitor
+Documentation=https://github.com/your-repo/nimbus-bot-monitor
+After=network.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=PLACEHOLDER_USER
+Group=PLACEHOLDER_USER
+WorkingDirectory=PLACEHOLDER_WORKDIR
+Environment="PATH=/usr/bin:/usr/local/bin:/usr/sbin:/sbin"
+EnvironmentFile=PLACEHOLDER_WORKDIR/.env
+ExecStart=/usr/bin/python3 PLACEHOLDER_WORKDIR/nimbus_bot_monitor.py
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=nimbus-monitor
+
+# Security settings
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

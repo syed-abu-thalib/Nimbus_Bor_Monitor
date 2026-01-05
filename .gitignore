@@ -1,0 +1,58 @@
+Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Environment and config
+.env
+*.env
+!config.example.env
+email_recipients.json
+!email_recipients.example.json
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+/syed/
+
+# Logs
+*.log
+nimbus_monitor.log
+
+# Reports (generated files)
+reports/*.txt
+reports/*.xlsx
+!reports/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+*.tar.gz
+*.tar
+
+# Temporary files
+*.old
+*.bak
+*.tmp
+ziPHhtx3
+weekly_report_.xlsx
+
+# Service files (system-specific)
+# Keep the template, ignore actual service file if it has user-specific paths
+# nimbus-monitor.service
